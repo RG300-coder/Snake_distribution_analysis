@@ -1,4 +1,4 @@
-######  Summarise changes in recorded British snake distribution using synthetic data based on real NBN Atlas data formats
+#  Summarise changes in recorded British snake distribution using synthetic data based on real NBN Atlas data formats
 
 
 ### Why this project?:
